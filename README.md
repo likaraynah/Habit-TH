@@ -1,44 +1,48 @@
-<div align="center">
+<p align="center">
+  <a href="https://likaraynah.github.io/Habit-TH/"><img src="public/favicon.svg" width="96" alt="Habit-TH logo"></a>
+</p>
 
-# Habit-TH · ติดตามนิสัย
+<h1 align="center">Habit-TH</h1>
 
-**เว็บแอปติดตามนิสัยรายวัน เช็กความสม่ำเสมอ ดูปฏิทิน Streak และสถิติ เก็บข้อมูลไว้ในเครื่อง**
-*A Thai daily habit tracker with streaks, a consistency calendar, and weekly/monthly stats, stored locally.*
+<p align="center">
+  <em>เช็กวันนี้ ดูสตรีค แล้วทำต่อพรุ่งนี้</em>
+</p>
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://likaraynah.github.io/Habit-TH/)
-![React 19](https://img.shields.io/badge/React%2019-0F172A?style=for-the-badge&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-0F172A?style=for-the-badge&logo=vite&logoColor=white)
+<p align="center">
+  <a href="https://likaraynah.github.io/Habit-TH/"><img src="https://img.shields.io/badge/Live%20Demo-Habit-TH-111111?style=flat-square" alt="Live Demo"></a>
+  <img src="https://img.shields.io/badge/React-19-React%2019-111111?style=flat-square" alt="React-19">
+  <img src="https://img.shields.io/badge/TypeScript-TypeScript-111111?style=flat-square" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Vite-Vite-111111?style=flat-square" alt="Vite">
+</p>
 
-</div>
+<p align="center">
+  <a href="https://likaraynah.github.io/Habit-TH/"><img src="assets/screenshot.png" width="880" alt="หน้า Habit-TH มุมมองวันนี้: วันที่ วงความคืบหน้า 2/4 และรายการนิสัย 4 รายการ"></a>
+</p>
 
-## 🔗 Live Demo
+<p align="center">
+  <strong>วันนี้ · ปฏิทิน · สถิติ · เก็บไว้ในเครื่อง ไม่ต้องล็อกอิน</strong>
+</p>
 
-**[https://likaraynah.github.io/Habit-TH/](https://likaraynah.github.io/Habit-TH/)**
+---
 
-## ✨ ฟีเจอร์หลัก (Features)
+## คืออะไร
 
-- มุมมอง **วันนี้** สำหรับเช็กนิสัยที่ทำแล้ว พร้อมวงความคืบหน้าของวัน
-- เช็กนิสัยของวันก่อนหน้าได้จากปฏิทิน แต่เช็กวันในอนาคตไม่ได้
-- เพิ่ม แก้ไข และลบนิสัย พร้อมชื่อ บันทึกสั้น ๆ (ไม่บังคับ) และเลือกสี
-- มุมมอง **ปฏิทิน** แบบรายสัปดาห์และรายเดือน แสดงความสม่ำเสมอ
-- มุมมอง **สถิติ**: สตรีคปัจจุบัน สตรีคที่ยาวที่สุด อัตราความสำเร็จ และอัตรา 30 วัน ของแต่ละนิสัย
-- ข้อความให้กำลังใจตามความคืบหน้าของวันและสตรีค
+Habit-TH คือเว็บแอปติดตามนิสัยรายวัน เช็กนิสัยที่ทำแล้ว ดูความสม่ำเสมอในปฏิทิน และดูสตรีคกับอัตราความสำเร็จของแต่ละนิสัย
+
+A Thai daily habit tracker with streaks, a calendar, and stats, stored locally.
+
+## ฟีเจอร์
+
+- มุมมอง **วันนี้** เช็กนิสัยที่ทำแล้ว พร้อมวงความคืบหน้าของวัน
+- มุมมอง **ปฏิทิน** แบบรายสัปดาห์และรายเดือน สีเข้มขึ้นเมื่อทำสำเร็จมากขึ้น แตะวันเพื่อดูรายละเอียด
+- เช็กหรือยกเลิกนิสัยของวันก่อนหน้าได้ แต่เช็กวันในอนาคตไม่ได้
+- มุมมอง **สถิติ** สตรีคปัจจุบัน สตรีคที่ยาวที่สุด อัตราความสำเร็จ อัตรา 30 วัน และจำนวนครั้งที่ทำสำเร็จ
+- เพิ่ม แก้ไข และลบนิสัย พร้อมชื่อ บันทึกสั้น ๆ (ไม่บังคับ) และสี
+- ข้อความให้กำลังใจตามความคืบหน้าของวัน และฉลองเมื่อสตรีคถึง 3, 7, 14, 21, 30, 50 หรือ 100 วัน
 - สลับโหมดสว่าง/มืด
-- เก็บข้อมูลใน `localStorage` ของเบราว์เซอร์
-- เปิดครั้งแรกจะมีตัวอย่างนิสัยให้ทดลองใช้ ถ้าลบนิสัยทั้งหมดจะแสดงหน้าว่างโดยไม่ใส่ตัวอย่างกลับมาเอง
+- เปิดครั้งแรกจะมีนิสัยตัวอย่าง 4 รายการ ถ้าลบนิสัยทั้งหมด จะเป็นหน้าว่างและไม่ใส่ตัวอย่างกลับมาเอง
 
-## 🛠 เทคโนโลยีที่ใช้ (Tech Stack)
-
-| ส่วน | รายละเอียด |
-| --- | --- |
-| UI | React 19, React DOM |
-| ภาษา | TypeScript |
-| Build tool | Vite, `@vitejs/plugin-react` |
-| Lint | oxlint |
-| ที่เก็บข้อมูล | `localStorage` |
-
-## 💻 การใช้งานในเครื่อง (Local Development)
+## เริ่มใช้งาน
 
 ต้องมี Node.js และ npm
 
@@ -58,9 +62,31 @@ npm run dev
 | `npm run preview` | เปิดดูไฟล์ที่ build แล้ว |
 | `npm run lint` | ตรวจโค้ดด้วย oxlint |
 
+## ทำงานอย่างไร
+
+React 19 + TypeScript + Vite
+
+นิสัย ประวัติการเช็ก และธีม เก็บรวมกันใน `localStorage` ที่คีย์ `habit-tracker-th-v1` ตอนโหลด ข้อมูลจะถูกตรวจรูปแบบ วันที่ที่ไม่ถูกต้องจะถูกข้าม และสีที่ไม่ใช่รหัสสีจะถูกแทนด้วยสีเริ่มต้น
+
+ทุกครั้งที่ push ขึ้น `main` GitHub Actions จะ build และ deploy ไปที่ GitHub Pages
+
+## FAQ
+
+**ลืมเช็กเมื่อวาน ย้อนไปเช็กได้ไหม**
+ได้ เปิดปฏิทินแล้วแตะวันนั้น ส่วนวันพรุ่งนี้ยังเช็กล่วงหน้าไม่ได้
+
+**ข้อมูลซิงก์ข้ามเครื่องไหม**
+ไม่ซิงก์ ข้อมูลอยู่ในเบราว์เซอร์ของเครื่องที่คุณใช้
+
+**ลบนิสัยตัวอย่างแล้ว มันจะกลับมาไหม**
+ไม่กลับมา ตัวอย่างถูกใส่เฉพาะตอนที่ยังไม่เคยมีข้อมูลในเครื่อง
+
+**สตรีคขาดแล้วต้องเริ่มใหม่ไหม**
+ใช่ แต่นิสัยเดิมยังอยู่ เริ่มนับใหม่ได้ทันที
+
 ---
 
-<div align="center">
+<p align="center">
   <sub>
     <a href="https://likaraynah.github.io/likaraynah/">Portfolio</a>
     &nbsp;·&nbsp;
@@ -68,4 +94,4 @@ npm run dev
     &nbsp;·&nbsp;
     <a href="https://github.com/likaraynah">@likaraynah</a>
   </sub>
-</div>
+</p>
