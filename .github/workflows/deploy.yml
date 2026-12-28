@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: github-pages
@@ -40,3 +41,28 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: gh-pages
+
+      # GITHUB_TOKEN pushes do not reliably start a Pages build for branch publishing.
+      # Request a build explicitly so the live site updates from the new gh-pages commit.
+      - name: Request GitHub Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+          expected_sha="$(gh api "repos/${GITHUB_REPOSITORY}/git/ref/heads/gh-pages" --jq .object.sha)"
+          for _ in $(seq 1 30); do
+            build_json="$(gh api "repos/${GITHUB_REPOSITORY}/pages/builds/latest")"
+            status="$(printf '%s' "$build_json" | jq -r .status)"
+            commit="$(printf '%s' "$build_json" | jq -r .commit)"
+            echo "Pages build status=${status} commit=${commit} expected=${expected_sha}"
+            if [ "$status" = "built" ] && [ "$commit" = "$expected_sha" ]; then
+              exit 0
+            fi
+            if [ "$status" = "errored" ]; then
+              printf '%s\n' "$build_json"
+              exit 1
+            fi
+            sleep 10
+          done
+          echo "Timed out waiting for GitHub Pages to publish ${expected_sha}"
+          exit 1
